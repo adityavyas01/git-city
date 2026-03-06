@@ -34,10 +34,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    creator: "@samuelrizzondev",
-    site: "@samuelrizzondev",
+    creator: "@adityavyas01",
+    site: "@adityavyas01",
   },
-  authors: [{ name: "Samuel Rizzon", url: "https://x.com/samuelrizzondev" }],
+  authors: [{ name: "Aditya Vyas", url: "https://x.com/adityavyas01" }],
   icons: {
     icon: "/favicon.ico",
     apple: "/apple-icon.png",
@@ -61,8 +61,8 @@ const jsonLd = {
   operatingSystem: "Web",
   author: {
     "@type": "Person",
-    name: "Samuel Rizzon",
-    url: "https://x.com/samuelrizzondev",
+    name: "Aditya Vyas",
+    url: "https://x.com/adityavyas01",
   },
   offers: {
     "@type": "Offer",

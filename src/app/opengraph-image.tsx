@@ -210,7 +210,7 @@ export default async function Image() {
               color: muted,
             }}
           >
-            by @samuelrizzondev
+            by @adityavyas01
           </div>
         </div>
       </div>

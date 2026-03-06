@@ -20,8 +20,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    creator: "@samuelrizzondev",
-    site: "@samuelrizzondev",
+    creator: "@adityavyas01",
+    site: "@adityavyas01",
   },
 };
 
@@ -324,7 +324,7 @@ export default async function AdvertisePage() {
                 },
                 {
                   q: "What if I want a refund?",
-                  a: "Refunds are evaluated on a case-by-case basis. Contact samuelrizzondev@gmail.com within the first 24 hours if there's an issue with your ad.",
+                  a: "Refunds are evaluated on a case-by-case basis. Contact adityavyas01@gmail.com within the first 24 hours if there's an issue with your ad.",
                 },
               ].map((item) => (
                 <div key={item.q} className="border-[2px] border-border p-5">
@@ -342,23 +342,23 @@ export default async function AdvertisePage() {
             <p className="text-xs text-muted normal-case">
               Questions?{" "}
               <a
-                href="mailto:samuelrizzondev@gmail.com"
+                href="mailto:adityavyas01@gmail.com"
                 className="transition-colors hover:text-cream"
                 style={{ color: ACCENT }}
               >
-                samuelrizzondev@gmail.com
+                adityavyas01@gmail.com
               </a>
             </p>
             <p className="mt-4 text-xs text-muted normal-case">
               built by{" "}
               <a
-                href="https://x.com/samuelrizzondev"
+                href="https://x.com/adityavyas01"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="transition-colors hover:text-cream"
                 style={{ color: ACCENT }}
               >
-                @samuelrizzondev
+                @adityavyas01
               </a>
             </p>
           </div>

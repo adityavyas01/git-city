@@ -139,12 +139,12 @@ function SupportContent() {
               <span style={{ color: ACCENT }}>02.</span> GitHub Sponsors
             </p>
             <a
-              href="https://github.com/sponsors/srizzon"
+              href="https://github.com/sponsors/adityavyas01"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-press mt-4 inline-block border-[2px] border-border px-5 py-2 text-xs text-muted transition-colors hover:border-border-light hover:text-cream"
             >
-              github.com/sponsors/srizzon
+              github.com/sponsors/adityavyas01
             </a>
           </div>
 

@@ -131,13 +131,13 @@ export default function PrivacyPage() {
             <p>
               Questions about your data? Reach out at{" "}
               <a
-                href="https://x.com/samuelrizzondev"
+                href="https://x.com/adityavyas01"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="transition-colors hover:text-cream"
                 style={{ color: ACCENT }}
               >
-                @samuelrizzondev
+                @adityavyas01
               </a>{" "}
               on X.
             </p>

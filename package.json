@@ -3,12 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "description": "Your GitHub profile as a 3D pixel art building in an interactive city",
-  "homepage": "https://thegitcity.com",
+  "homepage": "https://example.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/srizzon/git-city"
+    "url": "https://github.com/adityavyas01/git-city"
   },
-  "author": "Samuel Rizzon",
+  "author": "Aditya Vyas",
   "license": "AGPL-3.0",
   "keywords": [
     "github",
@@ -20,7 +20,8 @@
     "nextjs"
   ],
   "scripts": {
-    "dev": "next dev -p 3001",
+    "predev": "node scripts/kill-port.js",
+    "dev": "next dev -p 8000",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"
