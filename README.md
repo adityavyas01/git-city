@@ -22,6 +22,7 @@ Git City transforms every GitHub profile into a unique pixel art building. The m
 
 - **3D Pixel Art Buildings** — Each GitHub user becomes a building with height based on contributions, width based on repos, and lit windows representing activity
 - **Free Flight Mode** — Fly through the city with smooth camera controls, visit any building, and explore the skyline
+- **🆕 Walk Mode** — First-person Minecraft-style walking with WASD controls, sprint, jump, collision detection, and head-bob
 - **Profile Pages** — Dedicated pages for each developer with stats, achievements, and top repositories
 - **Achievement System** — Unlock achievements based on contributions, stars, repos, referrals, and more
 - **Building Customization** — Claim your building and customize it with items from the shop (crowns, auras, roof effects, face decorations)
@@ -72,7 +73,7 @@ cp .env.example .env.local
 npm run dev
 ```
 
-Open [http://localhost:3001](http://localhost:3001) to see the city.
+Open [http://localhost:8000](http://localhost:8000) to see the city.
 
 ## License
 
@@ -81,5 +82,5 @@ Open [http://localhost:3001](http://localhost:3001) to see the city.
 ---
 
 <p align="center">
-  Built by <a href="https://x.com/samuelrizzondev">@samuelrizzondev</a>
+  Originally created by <a href="https://x.com/samuelrizzondev">@samuelrizzondev</a> · Modified by <a href="https://github.com/adityavyas01">@adityavyas01</a>
 </p>

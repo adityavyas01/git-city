@@ -2270,7 +2270,17 @@ function HomeContent() {
                   : "A global city of GitHub developers. Find yourself."}
               </p>
               <p className="pointer-events-auto mt-1 text-[9px] text-cream/50 normal-case">
-                built by{" "}
+                originally by{" "}
+                <a
+                  href="https://x.com/samuelrizzondev"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="transition-colors hover:text-cream"
+                  style={{ color: theme.accent }}
+                >
+                  @samuelrizzondev
+                </a>
+                {" · modified by "}
                 <a
                   href="https://x.com/adityavyas01"
                   target="_blank"
